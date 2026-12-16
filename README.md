@@ -43,5 +43,3 @@ Since this is a static website, no backend or build tools are required.
 
 ## Notes on Content
 - All visible website content is written in Indonesian, except for standard technical terminology (e.g., Technical Writer, Web Developer, System Analyst).
-- Placeholders like `[ACTUAL_GITHUB_URL]` and `[ACTUAL_LINKEDIN_URL]` should be replaced with real links when deploying.
-- Add `profile.jpg` in `assets/images/` and `CV_Rahmalia_Nuursyabaani.pdf` in `assets/cv/` before publishing.
