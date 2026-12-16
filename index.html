@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rahmalia Nuursya’baani — Technical Writer & Web Developer</title>
+    <meta name="description" content="Portofolio Rahmalia Nuursya’baani, Technical Writer dengan latar belakang Teknik Informatika dan pengalaman dalam dokumentasi teknis, laporan proyek, analisis sistem, serta pengembangan aplikasi berbasis web.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo"><span class="logo-divider"></span>WebPortofolio</a>
+            
+            <nav class="nav-links">
+                <a href="#tentang-saya">Tentang Saya</a>
+                <a href="#pengalaman">Pengalaman</a>
+                <a href="#proyek">Proyek</a>
+                <a href="#keahlian">Keahlian</a>
+            </nav>
+
+            <button class="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <div class="bg-section bg-primary">
+            <section id="hero" class="hero-section container">
+                <div class="hero-content">
+                    <p class="intro-greeting fade-in">HALO, SAYA</p>
+                    <div class="hero-name-wrapper fade-in">
+                        <h1 class="hero-name">Rahmalia Nuursya’baani</h1>
+                        <div class="hero-name-accent"></div>
+                    </div>
+                    <h2 class="hero-title fade-in">Technical Writer & <span class="text-accent">Web Developer</span></h2>
+                    
+                    <p class="hero-tagline fade-in">Mengubah informasi teknis yang kompleks menjadi dokumentasi yang jelas, terstruktur, dan mudah dipahami.</p>
+                    
+                    <p class="hero-description fade-in">Saya seorang Technical Writer dengan latar belakang Teknik Informatika yang berfokus pada dokumentasi teknis, laporan proyek, analisis sistem, serta pengembangan aplikasi berbasis web.</p>
+                    
+                    <div class="hero-cta fade-in">
+                        <a href="#proyek" class="btn btn-primary">Lihat Proyek</a>
+                        <a href="assets/cv/CV Rahmalia N 2026.pdf" class="btn btn-outline" target="_blank" rel="noopener noreferrer" download>Unduh CV &darr;</a>
+                        <a href="https://docs.google.com/spreadsheets/d/1ATzsMRgROD4Yjz-83DvnAamf8HqozVGCp657vkP-jVs/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Lihat Daftar Dokumen</a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual fade-in">
+                    <div class="visual-decor shape-yellow"></div>
+                    <div class="visual-decor shape-red"></div>
+                    <div class="visual-decor shape-dots"></div>
+                    <div class="portrait-container">
+                        <img src="assets/profil.jpeg" alt="Rahmalia Nuursya’baani" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="portrait-fallback" style="display:none;">
+                            <!-- <span class="initials">RN</span> -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Apa yang Saya Kerjakan Section -->
+        <div class="bg-section bg-white">
+            <section id="apa-yang-saya-kerjakan" class="section-container container">
+                <div class="services-layout">
+                    <div class="services-header fade-in">
+                        <span class="section-label">01 — APA YANG SAYA KERJAKAN</span>
+                        <h2 class="section-title">Menghubungkan Dokumentasi, Sistem, dan Teknologi.</h2>
+                        <div class="services-header-accent"></div>
+                    </div>
+                    
+                    <div class="services-list">
+                        <div class="service-card card-accent-yellow">
+                            <span class="service-number text-accent">01</span>
+                            <h3 class="service-title">Dokumentasi Teknis</h3>
+                            <p class="service-desc">Menyusun dokumentasi teknis dan dokumentasi sistem untuk membantu menyampaikan informasi yang kompleks menjadi lebih jelas, terstruktur, dan mudah dipahami.</p>
+                            <span class="service-tags">Dokumentasi Sistem &middot; User Manual &middot; Dokumen Teknis</span>
+                        </div>
+                        <div class="service-card card-accent-red">
+                            <span class="service-number text-accent">02</span>
+                            <h3 class="service-title">Dokumentasi &amp; Laporan Proyek</h3>
+                            <p class="service-desc">Mendukung kebutuhan dokumentasi proyek melalui penyusunan KAK, proposal, laporan, dan dokumen pendukung lainnya sesuai dengan kebutuhan pekerjaan.</p>
+                            <span class="service-tags">KAK / TOR &middot; Proposal &middot; Project Reporting</span>
+                        </div>
+                        <div class="service-card card-accent-mixed">
+                            <span class="service-number text-accent">03</span>
+                            <h3 class="service-title">Analisis &amp; Pengembangan Web</h3>
+                            <p class="service-desc">Memiliki latar belakang dan ketertarikan pada analisis sistem serta pengembangan aplikasi berbasis web melalui pekerjaan dan proyek yang pernah dikerjakan.</p>
+                            <span class="service-tags">System Analysis &middot; Laravel &middot; Web Development</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Tentang Saya Section -->
+        <div class="bg-section bg-secondary">
+            <section id="tentang-saya" class="section-container container">
+                <div class="about-layout">
+                    <div class="about-visual fade-in">
+                        <div class="about-portrait-frame">
+                            <img class="about-portrait" width="500px"  src="assets/rahma-present.jpeg" alt="Rahmalia Nuursya’baani sedang melakukan presentasi">
+                        </div>
+                    </div>
+                    
+                    <div class="about-content fade-in">
+                        <div class="section-header">
+                            <span class="section-label">02 — TENTANG SAYA</span>
+                            <h2 class="section-title">Mengenal Saya Lebih Dekat</h2>
+                        </div>
+                        
+                        <p class="about-desc">Saya adalah Technical Writer dengan latar belakang Teknik Informatika yang berfokus pada dokumentasi teknis, laporan proyek, dan pengembangan sistem informasi. Saya juga memiliki ketertarikan pada pengembangan web dan analisis sistem.</p>
+                        
+                        <div class="about-highlights">
+                            <div class="highlight-card highlight-red">
+                                <span class="highlight-val">1 Tahun 5 Bulan</span>
+                                <span class="highlight-lbl">Pengalaman sebagai Technical Writer</span>
+                                <span class="highlight-detail">Sejak Juli 2025 · ±50 dokumen · ±10 instansi/klien</span>
+                            </div>
+                            <div class="highlight-card highlight-yellow">
+                                <span class="highlight-val">S1 Teknik Informatika</span>
+                                <span class="highlight-lbl">Universitas Pasundan</span>
+                                <span class="highlight-detail">2020–2024 · IPK 3,77</span>
+                            </div>
+                            <div class="highlight-card highlight-red">
+                                <span class="highlight-val">Pengembangan Website</span>
+                                <span class="highlight-lbl">Tugas Akhir — Bappelitbangda Kota Cimahi</span>
+                                <span class="highlight-detail">Website profil dan publikasi menggunakan framework Laravel.</span>
+                            </div>
+                            <div class="highlight-card highlight-yellow">
+                                <span class="highlight-val">2 Tahun Kepengurusan</span>
+                                <span class="highlight-lbl">Himpunan Mahasiswa Teknik Informatika</span>
+                                <span class="highlight-detail">2021-2022: Sekretaris Divisi Minat dan Bakat. 2022-2023: Wakil Sekretaris Umum.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Pengalaman Kerja Section -->
+        <div class="bg-section bg-primary">
+            <section id="pengalaman" class="section-container container">
+                <div class="section-header text-center fade-in">
+                    <span class="section-label">03 — PENGALAMAN KERJA</span>
+                    <h2 class="section-title">Pengalaman Profesional</h2>
+                </div>
+                
+                <div class="timeline-container fade-in">
+                    
+                    <!-- Experience 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-meta">
+                            <span class="timeline-date">Juli 2025 — Saat Ini</span>
+                            <span class="timeline-company">PT. Bentang Inspirasi Teknologi</span>
+                        </div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Technical Writer</h3>
+                            <ul class="timeline-list">
+                                <li>Menyusun dan mengelola berbagai dokumentasi proyek pengembangan sistem informasi, termasuk KAK, proposal, laporan proyek, dan manual pengguna.</li>
+                                <li>Membuat desain untuk kebutuhan open recruitment, foto produk digital, dan presentasi perusahaan.</li>
+                                <li>Menjadi pemateri dalam kegiatan Pemilihan Kepala Desa Digital di Kabupaten Indramayu dan Kabupaten Karawang.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-meta">
+                            <span class="timeline-date">Desember 2024 — Juni 2025</span>
+                            <span class="timeline-company">Program Studi Teknik Informatika</span>
+                        </div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Pekerja Lepas Support Administrasi Akreditasi</h3>
+                            <ul class="timeline-list">
+                                <li>Berkontribusi dalam penyusunan proposal dan laporan akhir penelitian hibah dosen.</li>
+                                <li>Menelusuri, mengumpulkan, dan mendokumentasikan publikasi ilmiah.</li>
+                                <li>Melakukan konversi dan standarisasi format dokumen sesuai kebutuhan administrasi dan pelaporan akreditasi.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-meta">
+                            <span class="timeline-date">Agustus 2023 — September 2023</span>
+                            <span class="timeline-company">Pemerintah Daerah Kota Cimahi</span>
+                        </div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Magang System Analyst</h3>
+                            <ul class="timeline-list">
+                                <li>Melakukan analisis kebutuhan pengguna sebagai dasar perancangan sistem berbasis web dan mobile.</li>
+                                <li>Merancang antarmuka aplikasi rencana kerja berbasis web dan mobile.</li>
+                                <li>Menyusun rancangan website profil dan publikasi informasi BAPPELITBANGDA.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience 4 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-meta">
+                            <span class="timeline-date">Juli 2021 — Maret 2022</span>
+                            <span class="timeline-company">PT. Arranet Indonesia Sejahtera</span>
+                        </div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Pekerja Lepas System Analyst</h3>
+                            <ul class="timeline-list">
+                                <li>Menyusun buku panduan pengguna atau User Guide untuk penggunaan sistem informasi perkuliahan.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+
+        <!-- Proyek Section -->
+        <div class="bg-section bg-secondary">
+            <section id="proyek" class="section-container container">
+                <div class="section-header text-center fade-in">
+                    <span class="section-label">04 — PROYEK</span>
+                    <h2 class="section-title">Proyek Pengembangan Web</h2>
+                    <p class="section-desc mx-auto">Kumpulan proyek pengembangan web yang pernah saya kerjakan selama masa perkuliahan dan eksplorasi pengembangan aplikasi.</p>
+                </div>
+                
+                <div class="projects-grid fade-in">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <div class="project-img-fallback fallback-website" role="img" aria-label="Ilustrasi visual website profil dan publikasi">
+                                <div class="mock-browser"><div class="mock-browser-bar"><i></i><i></i><i></i></div><div class="mock-browser-content"><span class="mock-accent-line"></span><span></span><span></span><div class="mock-blocks"><i></i><i></i><i></i></div></div></div>
+                                <span class="fallback-caption">Website &amp; Publikasi</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <span class="project-category">WEBSITE &middot; LARAVEL</span>
+                            <h3 class="project-title">Website Profil dan Publikasi BAPPELITBANGDA</h3>
+                            <p class="project-desc">Website profil dan publikasi informasi untuk kebutuhan penyajian informasi organisasi.</p>
+                            <div class="project-actions">
+                                <a href="https://github.com/rahmaliabaani/bappelitbangda-cimahi" target="_blank" rel="noopener noreferrer" class="link-text">Lihat di GitHub</a>
+                                <button class="btn-detail link-arrow" data-project="1">Lihat Detail &rarr;</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/resensi-buku.png" alt="Web App Resensi Buku" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                            <div class="project-img-fallback" style="display:none;">
+                                <span>Web App Preview</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <span class="project-category">WEB APP &middot; LARAVEL</span>
+                            <h3 class="project-title">Web App Resensi Buku</h3>
+                            <p class="project-desc">Aplikasi berbasis web untuk mengelola dan menampilkan informasi serta resensi buku.</p>
+                            <div class="project-actions">
+                                <a href="https://github.com/rahmaliabaani/Resensi-Buku" target="_blank" rel="noopener noreferrer" class="link-text">Lihat di GitHub</a>
+                                <button class="btn-detail link-arrow" data-project="2">Lihat Detail &rarr;</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/company-gym.png" alt="Website Company GYM" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                            <div class="project-img-fallback" style="display:none;">
+                                <span>Website Preview</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <span class="project-category">WEBSITE &middot; MATERIALIZE CSS</span>
+                            <h3 class="project-title">Website Company GYM</h3>
+                            <p class="project-desc">Website company profile untuk menampilkan informasi dan layanan sebuah tempat kebugaran.</p>
+                            <div class="project-actions">
+                                <a href="https://github.com/rahmaliabaani/itw203040084" target="_blank" rel="noopener noreferrer" class="link-text">Lihat di GitHub</a>
+                                <button class="btn-detail link-arrow" data-project="3">Lihat Detail &rarr;</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <div class="project-img-fallback fallback-app" role="img" aria-label="Ilustrasi visual aplikasi pengelolaan laundry">
+                                <div class="mock-app"><div class="mock-app-sidebar"></div><div class="mock-app-main"><span></span><span></span><div class="mock-app-panel"></div><div class="mock-app-row"></div><div class="mock-app-row short"></div></div></div>
+                                <span class="fallback-caption">Web Application</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <span class="project-category">WEB APP &middot; PHP, BOOTSTRAP</span>
+                            <h3 class="project-title">Web App Laundry</h3>
+                            <p class="project-desc">Aplikasi berbasis web yang dikembangkan untuk mendukung pengelolaan layanan laundry.</p>
+                            <div class="project-actions">
+                                <a href="https://github.com/rahmaliabaani/ApkLaundry-UJIKOM" target="_blank" rel="noopener noreferrer" class="link-text">Lihat di GitHub</a>
+                                <button class="btn-detail link-arrow" data-project="4">Lihat Detail &rarr;</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Keahlian Section -->
+        <div class="bg-section bg-primary">
+            <section id="keahlian" class="section-container container">
+                <div class="section-header text-center fade-in">
+                    <span class="section-label">05 — KEAHLIAN</span>
+                    <h2 class="section-title">Keahlian & Teknologi</h2>
+                </div>
+                
+                <div class="skills-layout fade-in">
+                    <div class="skill-group">
+                        <h3 class="skill-group-title icon-red-sm">Technical Writing</h3>
+                        <div class="skill-tags-modern">
+                            <span class="skill-pill">Dokumentasi Teknis</span>
+                            <span class="skill-pill">User Manual</span>
+                            <span class="skill-pill">Project Reporting</span>
+                            <span class="skill-pill">KAK / TOR</span>
+                            <span class="skill-pill">SRS</span>
+                            <span class="skill-pill">Dokumentasi Sistem</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-group">
+                        <h3 class="skill-group-title icon-yellow-sm">Web Development</h3>
+                        <div class="skill-tags-modern">
+                            <span class="skill-pill">HTML</span>
+                            <span class="skill-pill">CSS</span>
+                            <span class="skill-pill">Bootstrap</span>
+                            <span class="skill-pill">PHP</span>
+                            <span class="skill-pill">Laravel</span>
+                            <span class="skill-pill">MySQL</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-group">
+                        <h3 class="skill-group-title icon-red-sm">Analisis & Desain</h3>
+                        <div class="skill-tags-modern">
+                            <span class="skill-pill">System Analysis</span>
+                            <span class="skill-pill">UML</span>
+                            <span class="skill-pill">Figma</span>
+                            <span class="skill-pill">Draw.io</span>
+                            <span class="skill-pill">SDLC Waterfall</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-group">
+                        <h3 class="skill-group-title icon-yellow-sm">Tools</h3>
+                        <div class="skill-tags-modern">
+                            <span class="skill-pill">GitHub</span>
+                            <span class="skill-pill">Trello</span>
+                            <span class="skill-pill">Canva</span>
+                            <span class="skill-pill">Microsoft Office</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Hubungi Saya Section -->
+        <div class="bg-section bg-secondary">
+            <section id="hubungi-saya" class="section-container container text-center">
+                <div class="section-header fade-in">
+                    <span class="section-label">06 — HUBUNGI SAYA</span>
+                    <h2 class="section-title">Mari Terhubung</h2>
+                    <p class="section-desc mx-auto">Terbuka untuk peluang kerja, kolaborasi, maupun diskusi mengenai dokumentasi teknis, pengembangan sistem, dan teknologi.</p>
+                </div>
+                
+                <div class="contact-grid fade-in">
+                    <a href="mailto:[ACTUAL_EMAIL]" class="contact-card">
+                        <div class="contact-icon icon-yellow">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </div>
+                        <span class="contact-name">Email</span>
+                        <span class="contact-val">rahmalia.nuursya.baani02@gmail.com</span>
+                    </a>
+                    <a href="[ACTUAL_LINKEDIN_URL]" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="contact-icon icon-red">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </div>
+                        <span class="contact-name">LinkedIn</span>
+                        <span class="contact-val">Rahmalia Nuursya’baani</span>
+                    </a>
+                    <a href="[ACTUAL_GITHUB_URL]" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="contact-icon icon-yellow">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </div>
+                        <span class="contact-name">GitHub</span>
+                        <span class="contact-val">Profil GitHub</span>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Rahmalia Nuursya’baani. Dibuat dengan HTML, CSS, dan JavaScript.</p>
+            <div class="footer-socials">
+                <a href="[ACTUAL_GITHUB_URL]" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="[ACTUAL_LINKEDIN_URL]" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mailto:rahmalia.nuursya.baani02@gmail">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal" aria-label="Close modal">&times;</button>
+            <div id="modal-body">
+                <!-- Modal content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
